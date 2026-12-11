@@ -31,24 +31,11 @@
 
 <div align="center">
 
-### 🧊 3D Contribution Skyline
+### ⚡ Currently In The Loop
 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Skyline" width="100%"/>
+[![Live Terminal](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=800&color=F15BB5&center=true&vCenter=true&width=720&lines=%3E+curious+about+how+systems+work+under+the+hood...;%3E+experimenting+with+AI+%26+modern+software+dev...;%3E+turning+ideas+into+real-world+applications...;%3E+always+learning%2C+always+building.)](https://github.com/clayonhub)
 
-<br/><br/>
-
-<table>
-<tr>
-<td width="50%" align="center">
-  <b>⚡ 3D GitBlock View</b><br/><br/>
-  <img src="./profile-3d-contrib/profile-gitblock.svg" alt="3D GitBlock" width="100%"/>
-</td>
-<td width="50%" align="center">
-  <b>🌠 Animated 3D Seasons</b><br/><br/>
-  <img src="./profile-3d-contrib/profile-season-animate.svg" alt="3D Season Animate" width="100%"/>
-</td>
-</tr>
-</table>
+<img src="https://capsule-render.vercel.app/api?type=shark&height=80&color=0:0d0221,50:9b5de5,100:00f5d4&animation=twinkling" width="100%" alt="Animated Wave"/>
 
 </div>
 
